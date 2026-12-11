@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Shipped, blocked on you: deterministic entry program.
 
-Standard library only, no network. Revised after gate check. Writes the entry text to
+Standard library only, no network. Revised after gate check. Revised after gate check, shipped/doing/blocked. Writes the entry text to
 entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
 """
 
@@ -13,7 +13,7 @@ MAX_CHARS = 160
 
 
 def check_entry(text):
-    """Gate checks: trimmed, length cap, single line when capped tight."""
+    """Gate checks for the standup line: trimmed, length cap, single line when capped tight."""
     if not text or text != text.strip():
         raise ValueError("entry must be trimmed")
     if MAX_CHARS and len(text) > MAX_CHARS:
